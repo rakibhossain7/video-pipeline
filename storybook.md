@@ -28,4 +28,9 @@ Narration in short sentences with a pause between them, one text pair per senten
 (the reference is quieter, -17). Build the timing from the recorded voice, not the other way round.
 
 ## Gate
-Show the character sheets first, then one finished scene as a short clip. Make the rest only after a yes.
+At the brief, ask once: "Do you want to check the character sheets and first scene, or leave it to me?"
+- Check (default if no answer): show the character sheets first, then one finished scene as a short clip.
+  Make the rest only after a yes.
+- Leave it to me: compare each sheet with its photo and each scene with its sheet, redo what drifts, go on to
+  the finished video, and list the differences that remain. This choice covers the brief, storyboard and
+  stills gates only. Photos of real people are still needed, and nothing is posted without a yes.
